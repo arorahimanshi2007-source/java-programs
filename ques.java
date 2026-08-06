@@ -1,85 +1,112 @@
 import java.util.Scanner;
-public class ques {
-    // public static int largest(int num1,int num2){
+// public class ques {
+//     public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+    //     int balance = sc.nextInt();
+    //    int amount = sc.nextInt();
 
-    // //    if(num1>num2){
-    // //     return num1;
-    // //    }
-    // //    else{
-    // //    return num2;
-    // //    }
+    //    double bill;
+    //    if(units<=100){
+    //     bill = units *5;
+    //    }
+    //    else if(units<=200){
+    //     bill = (100*5) + ((units -100)*7);
+    //    }
+    //    else{
+    //     bill = (100*5) + (200*7) + ((units-200)*10);
+    //    }
+    //     System.out.println("Electricity Bill = ₹" + bill);
+
+
+
+        //  if(balance>amount){
+        //     if(amount % 100 == 0){
+        //         System.out.println("Transacton Sucessful");
+        //     }
+        //     else {
+        //         System.out.println("invalid amount");
+        //     }
+        //  }
+
+        // int days = sc.nextInt();
+
+        // double amt;
+        // if(days<=5){
+        //     amt = days * 2;
+        // }
+        // else if(days<=10){
+        //     amt = (5*2) + ((days - 5)*5);
+        // }
+        // else{
+        //     amt = (5*2) + (5*10) + ((days-10)*10);
+
+        // }
+
+        // System.out.println(amt);
+     
+
+    //   System.out.println("enter size of array");
+    //   int n = sc.nextInt();
+    //   int[] arr = new int[n];   
+      
+    //   for(int i = 0;i<n;i++){
+    //     arr[i]= sc.nextInt();
+    //   }
+    //   int present = 0;
+    //   for(int i=0;i<n;i++){
+    //     if(arr[i] == 1){
+    //         present++;
+    //     }
     // }
+    //    System.out.println(present);
 
 
-    // public static int add(int a,int b){
-    //     return a+b;
-    // }
-    // public static int subtract(int a,int b){
-    //     return a-b;
-    // }
-    // public static int divide(int a,int b){
-    //     return a/b;
-    // }
-    // public static int multiply(int a,int b){
-    //     return a*b;
-    // }
 
 
-    // public static int add(int a,int b){
-    //     return a+b;
-    // }
-    // public static int add(int a,int b,int c){
-    //    return a+b+c;
-    // }
-    // public static double add(double a,double b){
-    //     return a+b;
-    // }
-    // public static void main(String[] args){
-    //     Scanner sc = new Scanner(System.in);
+    class BankAccount{
+        String name;
+        int acc_number;
+        int balance;
+    
+      
+    BankAccount(String a,int b,int c){
+         name = a;
+        acc_number =b;
+       
+        balance=c;
+    }
 
-    //     System.out.println("1. Addition");
-    //     System.out.println("2. Subtraction");
-    //     System.out.println("3. Multiplication");
-    //     System.out.println("4. Division");
-    //     System.out.println("enter your choice");
-    //     int choice = sc.nextInt();
-        // System.out.println("enter first number");
-        // int num1 = sc.nextInt();
-        // System.out.println("enter your second number");
-        // int num2 = sc.nextInt();
+     void display() {
+        System.out.println("Customer Name  : " + name);
+        System.out.println("Account Number : " + acc_number);
+        System.out.println("Balance        : " + balance);
+    }
 
-        // System.out.println(add(5,6));
-        //  System.out.println(add(5,6,7));
-        //  System.out.println(add(5.0,6.0));
-    //     // int result = largest(num1,num2);
-    //     // System.out.println(result);
+}
 
-    //     switch(choice){
-    //         case 1:
-    //             System.out.println("SOLUTION:" + add(num1,num2));
-    //             break;
-    //         case 2:
-    //             System.out.println("SOLUTION:" + subtract(num1,num2));
-    //             break;
-    //         case 3:
-    //             System.out.println("SOLUTION:" + multiply(num1,num2));
-    //              break;
-    //         case 4:
-    //              if (num2 != 0)
-    //                 System.out.println("Answer = " + divide(num1,num2));
-    //             else
-    //                 System.out.println("Division by zero is not possible.");
-    //             break;
 
-    //         default:
-    //             System.out.println("Invalid number");
-                
+public class ques{
+    public static void main(String[] args){
 
+        Scanner sc = new Scanner(System.in);
+        int accNo = sc.nextInt();
+        sc.nextLine();
+        String name = sc.nextLine();
+        int bal = sc.nextInt();
+        BankAccount b = new BankAccount(name, accNo, bal);
+        b.display();
+    }
+}
+
+
+
+
+       
         
 
 
-    }
 
-    }
+
     
-
+    // }
+// }
